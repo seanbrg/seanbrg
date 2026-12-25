@@ -1,42 +1,33 @@
-# Hi, I'm Sean 👋
-Computer Science graduate specializing in AI and Data Science. I build across the ML stack: model training and evaluation, data pipelines, backend services, and the occasional drop down to RTL and hardware.
-```text
-ml engineering  ·  data engineering  ·  backend  ·  a bit of hardware/RTL
-```
-### 🔭 Currently building
-- Multi-agent AI platform that advises on careers by routing questions across specialized LangGraph agents over a vector store
-- Computer vision app that detects roads in satellite imagery and computes shortest paths across them
-- SystemVerilog verification, working up from a simple FIFO to a full Sobel accelerator and testbench
+# Sean Berger
 
-### 🛠️ Tech I work with
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat&logo=pytorch&logoColor=white)
-![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat&logo=langchain&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat&logo=fastapi&logoColor=white)
-![React](https://img.shields.io/badge/React-61DAFB?style=flat&logo=react&logoColor=black)
-![Java](https://img.shields.io/badge/Java-007396?style=flat&logo=openjdk&logoColor=white)
-![Spring](https://img.shields.io/badge/Spring%20Boot-6DB33F?style=flat&logo=springboot&logoColor=white)
-![SystemVerilog](https://img.shields.io/badge/SystemVerilog-525252?style=flat)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat&logo=linux&logoColor=black)
+I'm a computer science graduate mostly interested in embedded, hardware testing and low-level software. Before my degree I participated in robotics tournaments and repaired Apple devices in a lab, which is where I got into figuring out why things break.
 
-On the AI engineering side I also spend time with ChromaDB, LangGraph and Airflow.
+I also work on backend and AI projects, so this page is a bit of a mix.
 
-### 📌 A few projects
+## Projects
 
-- **Vector: AI Career Advisor**: AI-powered career platform. FastAPI backend with a multi-agent LangGraph orchestrator that routes to SQL, resume, and job-advisory agents, a React/Vite frontend, and an Airflow ETL pipeline feeding a vector store.
-- **Road Route Planner**: A routing tool that finds roads in satellite images with D-LinkNet segmentation, then solves for the shortest path between points.
-- **S-Emulator IDE**: An IDE and compiler toolchain written in Java from scratch for the programming language S.
-- **Issueflow**: Server-side web app for tracking issues and comments over multiple projects.
+**STM32 Morse code transmitter** (C)
+Send it text over UART and it blinks the message in Morse on an LED. It's bare-metal, with no HAL or RTOS. It's a small project, but I learned a lot from getting the interrupts, timer and buffers to work together.
 
-### 📊 GitHub
-![Sean's GitHub stats](https://github-readme-stats.vercel.app/api?username=seanbrg&show_icons=true&hide_border=true&cache_seconds=86400)
+**Sobel edge detection accelerator** (SystemVerilog)
+An image filter written as hardware, plus the test environment for it. The tests send random inputs and stalls, and compare every pixel to a reference model. It only runs in simulation for now.
 
-### 🎲 Off the clock
-I run several D&D 5e campaigns as a Dungeon Master and design original adventures, and I'm slowly building a worldbuilding-heavy indie game solo. The same instincts that make a good system design tend to make a good campaign.
-I also enjoy bouldering and hiking.
+**ESP32 voice assistant** (C++)
+Press a button and ask a question, and it plays back an answer from a cloud AI service.
 
-### 📫 Find me
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://linkedin.com/in/sean-k-berger)
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white)](https://github.com/seanbrg)
-[![Email](https://img.shields.io/badge/Email-D14836?style=flat&logo=gmail&logoColor=white)](mailto:sean.k.berger@gmail.com)
+**[Vector](https://github.com/Vector-AI-Career-Advisor/vector-ai-career-advisor)** (Python)
+A job search platform I built with a friend. It collects job postings every day, and AI agents help you find relevant ones and tailor your resume to them. This is the biggest project here.
+
+**[Road route planner](https://github.com/seanbrg/road-route-planner)** (Python, PyTorch)
+Finds the roads in a satellite image, then works out the shortest path between two points.
+
+**S-Emulator** (Java)
+A compiler, virtual machine and IDE for a small programming language, also a two-person project.
+
+## What I use
+
+C, C++, Python, Java, SystemVerilog, SQL, Linux, Git, GDB, Pytest, FastAPI, PostgreSQL, Docker, PyTorch
+
+## Contact
+
+[LinkedIn](https://linkedin.com/in/sean-k-berger) or sean.k.berger@gmail.com
