@@ -18,10 +18,10 @@ Finds the roads in a satellite image, then works out the shortest path between t
 **[S-Emulator](https://github.com/seanbrg/S-Emulator)** (Java)
 A compiler, virtual machine and IDE for a small programming language, also a two-person project.
 
-**Sobel edge detection accelerator** (SystemVerilog)
+**[Sobel edge detection accelerator](https://github.com/seanbrg/sobel-accelerator)** (SystemVerilog)
 An image filter written as hardware, plus the test environment for it. The tests send random inputs and stalls, and compare every pixel to a reference model. It only runs in simulation for now.
 
-**ESP32 voice assistant** (C++)
+**ESP32 voice assistant (WIP)** (C++)
 Press a button and ask a question, and it plays back an answer from a cloud AI service.
 
 
